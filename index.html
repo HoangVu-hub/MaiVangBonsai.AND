@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anh Nông Dân - Mai Vàng Bonsai | Vĩnh Long</title>
+<meta name="description" content="Mai vàng bonsai cho người yêu nghệ thuật cây cảnh. Xem cây thật, tư vấn chăm sóc, giao tận nơi. Hotline 0339 772 268, Ấp Thanh Yên, xã Vĩnh Thành, Vĩnh Long.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Anh Nông Dân - Mai Vàng Bonsai">
+<meta property="og:description" content="Mai vàng bonsai cho người yêu nghệ thuật cây cảnh. Hotline 0339 772 268.">
+<meta property="og:image" content="https://anhnongdan.pages.dev/assets/og.jpg">
+<meta name="theme-color" content="#0D2B1F">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+/* Layout concept: deep forest green and ivory bands taken from the brand logo, gold hairlines, one real photo per band, sticky header with hotline, persistent call bar on phones */
+:root{
+  --forest:#0D2B1F;
+  --forest-2:#12372A;
+  --forest-deep:#071A12;
+  --ivory:#F6F0E0;
+  --ivory-2:#EFE6CE;
+  --card-light:#FBF8EE;
+  --ink:#1B2A21;
+  --ink-soft:#56604F;
+  --on-dark:#F3EAD2;
+  --on-dark-soft:#B7C4B6;
+  --gold:#D8B35C;
+  --gold-text:#6F5414;
+  --line-dark:rgba(216,179,92,.26);
+  --line-light:rgba(27,42,33,.14);
+  --shadow:0 28px 60px -28px rgba(0,0,0,.55);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--forest);color:var(--on-dark);font-family:'Be Vietnam Pro',system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;margin:0;text-wrap:balance;line-height:1.1}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font-family:inherit}
+img,svg{max-width:100%}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+section{scroll-margin-top:76px}
+.container{max-width:1160px;margin:0 auto;padding-inline:max(20px,4vw)}
+.band{padding-block:112px}
+.dark{background:var(--forest);color:var(--on-dark)}
+.dark h2,.dark h3{color:var(--on-dark)}
+.light{background:var(--ivory);color:var(--ink)}
+.light h2,.light h3{color:var(--ink)}
+.light-2{background:var(--ivory-2);color:var(--ink)}
+.light-2 h2,.light-2 h3{color:var(--ink)}
+h2{font-size:clamp(32px,3.8vw,48px)}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.light .eyebrow,.light-2 .eyebrow{color:var(--gold-text)}
+.section-head{max-width:640px;margin-bottom:56px;display:grid;gap:18px}
+.section-head p{font-size:17px;color:var(--on-dark-soft)}
+.light .section-head p,.light-2 .section-head p{color:var(--ink-soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;min-height:48px;padding:12px 26px;border-radius:6px;font-weight:600;font-size:14.5px;letter-spacing:.03em;border:1px solid transparent;cursor:pointer;transition:background .18s ease, transform .18s ease, border-color .18s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-gold{background:var(--gold);color:var(--forest)}
+.btn-gold:hover{background:#E4C378}
+.btn-line-dark{border-color:rgba(216,179,92,.6);color:var(--on-dark);background:transparent}
+.btn-line-dark:hover{background:rgba(216,179,92,.12)}
+.btn-line-light{border-color:rgba(27,42,33,.3);color:var(--ink);background:transparent}
+.btn-line-light:hover{background:rgba(27,42,33,.06)}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px}
+
+/* header */
+header.nav{position:sticky;top:0;z-index:40;background:rgba(9,30,21,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line-dark)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
+.nav-row.container{max-width:1280px}
+.brand{display:flex;align-items:center;gap:14px;color:var(--on-dark)}
+.brand-seal{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 1px var(--line-dark)}
+.brand-text{display:grid;gap:2px;line-height:1;white-space:nowrap}
+.brand-text b{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;letter-spacing:.16em}
+.brand-text span{font-size:9.5px;font-weight:600;letter-spacing:.32em;color:var(--gold)}
+.nav-links{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14.5px;font-weight:500;white-space:nowrap}
+.nav-links a{color:var(--on-dark-soft);padding-block:8px;transition:color .15s ease}
+.nav-links a:hover{color:var(--gold)}
+.nav-actions{display:flex;align-items:center;gap:18px}
+.nav-phone{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px;color:var(--on-dark);white-space:nowrap}
+.nav-phone svg{color:var(--gold)}
+.burger{display:none;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:1px solid var(--line-dark);border-radius:8px;color:var(--on-dark);cursor:pointer}
+.mobile-panel{flex-direction:column;list-style:none;margin:0;padding:6px 0 20px}
+.mobile-panel a{display:block;padding:14px 4px;font-weight:500;border-bottom:1px solid var(--line-dark);color:var(--on-dark)}
+@media (max-width:1240px){
+  .nav-phone{display:none}
+}
+@media (max-width:1040px){
+  .nav-links{display:none}
+  .burger{display:inline-flex}
+}
+@media (max-width:460px){
+  .brand{gap:10px}
+  .brand-seal{width:40px;height:40px}
+  .brand-text b{font-size:16px;letter-spacing:.1em}
+  .brand-text span{font-size:8.5px;letter-spacing:.22em}
+  .nav-row{gap:10px}
+  .nav-actions{gap:10px}
+  .nav-actions .btn{padding:10px 14px;min-height:44px}
+}
+
+/* hero */
+.hero{padding-block:72px 0;background:radial-gradient(60% 70% at 78% 38%, rgba(216,179,92,.16), transparent 70%), var(--forest)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:center;padding-bottom:72px}
+.hero h1{font-size:clamp(38px,5.2vw,66px);margin-top:22px;color:var(--on-dark)}
+.hero h1 em{color:var(--gold);font-style:italic;font-weight:600}
+.hero .lede{font-size:18px;color:var(--on-dark-soft);margin-top:24px;max-width:50ch}
+.hero .btn-row{margin-top:36px}
+.trust{list-style:none;margin:40px 0 0;padding:0;display:grid;gap:14px}
+.trust li{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--on-dark)}
+.trust svg{flex:none;margin-top:4px;color:var(--gold)}
+.hero-art{display:flex;justify-content:center}
+.hero-art img{width:100%;height:auto;max-width:480px;aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px var(--line-dark), 0 40px 90px -30px rgba(216,179,92,.35)}
+.strip{border-top:1px solid var(--line-dark);background:rgba(7,26,18,.6)}
+.strip-row{display:flex;flex-wrap:wrap;gap:12px 40px;padding-block:22px;align-items:center}
+.strip a,.strip span.item{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:14.5px;color:var(--on-dark)}
+.strip svg{color:var(--gold);flex:none}
+.strip a:hover{color:var(--gold)}
+@media (max-width:900px){
+  .hero{padding-block:48px 0}
+  .hero-grid{grid-template-columns:1fr;gap:44px;padding-bottom:56px}
+  .hero-art img{max-width:340px}
+  .band{padding-block:72px}
+}
+
+/* about */
+.banner{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 30px 70px -34px rgba(13,43,31,.7), 0 0 0 1px rgba(13,43,31,.4)}
+.about-copy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;margin-top:64px;align-items:start}
+.about-copy p.big{font-size:18px;color:var(--ink-soft);margin-top:20px;max-width:52ch}
+.check-list{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.check-list li{display:flex;gap:16px;align-items:flex-start;padding-block:20px;border-bottom:1px solid var(--line-light);font-size:16px}
+.check-list li:first-child{border-top:1px solid var(--line-light)}
+.check-list svg{flex:none;margin-top:4px;color:var(--gold-text)}
+.about-cta{margin-top:32px}
+@media (max-width:900px){.about-copy{grid-template-columns:1fr;gap:32px;margin-top:40px}}
+
+/* products */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.p-card{background:var(--forest-2);border:1px solid var(--line-dark);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:20px}
+.ph{aspect-ratio:4/5;overflow:hidden;border-radius:10px;border:1px solid var(--line-dark);background:radial-gradient(70% 70% at 50% 40%, rgba(216,179,92,.1), transparent 75%), var(--forest);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--on-dark-soft);font-size:13px;text-align:center;padding:12px}
+.ph img{width:100%;height:100%;object-fit:contain;display:block}
+.spec-note{margin:0;font-size:14.5px;line-height:1.6;color:var(--on-dark-soft)}
+.spec-note b{color:var(--gold);font-weight:600}
+.p-card h3{font-size:26px}
+.spec{margin:0;display:grid}
+.spec div{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--line-dark);font-size:14.5px}
+.spec dt{color:var(--on-dark-soft)}
+.spec dd{margin:0;font-weight:500;text-align:right;color:var(--gold)}
+.p-actions{display:grid;gap:10px;margin-top:auto}
+.p-note{margin-top:36px;font-size:15px;color:var(--on-dark-soft);max-width:60ch}
+.signup{margin-top:64px;padding-top:40px;border-top:1px solid var(--line-dark);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px;align-items:center}
+.signup h3{font-size:28px}
+.signup p{margin-top:8px;color:var(--on-dark-soft);font-size:15px}
+.signup-row{display:flex;flex-wrap:wrap;gap:12px}
+.signup-row input{flex:1 1 170px;min-height:48px;padding:12px 14px;border-radius:6px;border:1px solid var(--line-dark);background:var(--forest);color:var(--on-dark);font-size:16px}
+.signup-row input::placeholder{color:#8FA08F}
+.signup-done{display:flex;align-items:center;gap:12px;color:var(--on-dark)}
+.signup-done svg{color:var(--gold);flex:none}
+@media (max-width:980px){.card-grid{grid-template-columns:1fr 1fr}.signup{grid-template-columns:1fr}}
+@media (max-width:640px){.card-grid{grid-template-columns:1fr}}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.svc{background:var(--card-light);border:1px solid var(--line-light);border-radius:14px;padding:32px 28px}
+.svc svg{color:var(--gold-text)}
+.svc h3{font-size:26px;margin-top:22px}
+.svc p{margin-top:10px;color:var(--ink-soft);font-size:15.5px}
+.svc-cta{margin-top:40px}
+@media (max-width:900px){.svc-grid{grid-template-columns:1fr}}
+
+/* feedback */
+.video-head{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;flex-wrap:wrap;margin-bottom:48px}
+.channel{display:flex;align-items:center;gap:16px;background:var(--forest);color:var(--on-dark);border-radius:16px;padding:14px 16px;box-shadow:0 14px 34px rgba(7,26,18,.18);flex-wrap:wrap}
+.channel img{border-radius:50%;border:1px solid var(--gold);flex:none;width:56px;height:56px}
+.channel-text{display:grid;gap:2px;font-size:14px;min-width:0}
+.channel-text b{font-size:16px;font-weight:600}
+.channel-text span{color:var(--gold);font-weight:500}
+.channel-text em{font-style:normal;color:var(--on-dark-soft);font-size:12.5px}
+.channel-btn{min-height:44px;padding:10px 18px;border:1px solid var(--gold)}
+.video-grid{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:8px 4px 20px;margin-inline:-4px;scrollbar-width:thin;scrollbar-color:var(--gold-text) transparent;-webkit-overflow-scrolling:touch}
+.video-grid:empty{display:none}
+.video-item{flex:0 0 calc((100% - 48px)/3);scroll-snap-align:start;min-width:0;margin:0;background:var(--forest);border-radius:16px;padding:14px;display:grid;gap:12px;box-shadow:0 14px 34px rgba(7,26,18,.18)}
+.video-frame{aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#000}
+.video-frame iframe{width:100%;height:100%;border:0;display:block}
+.video-item figcaption{text-align:center}
+.video-item figcaption a{color:var(--gold);font-weight:600;font-size:14.5px;letter-spacing:.03em;padding:6px 10px;display:inline-block}
+@media (max-width:980px){.video-item{flex-basis:calc((100% - 24px)/2)}}
+@media (max-width:600px){.video-item{flex-basis:82%}}
+.video-nav{display:flex;gap:10px;justify-content:flex-end;margin-top:4px}
+.video-nav button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(13,43,31,.35);background:transparent;color:var(--forest);cursor:pointer;display:grid;place-items:center;transition:background .15s}
+.video-nav button:hover{background:var(--forest);color:var(--ivory)}
+.video-nav button:focus-visible{outline:2px solid var(--gold-text);outline-offset:2px}
+.video-empty{margin:0;color:var(--ink-soft);font-size:16px}
+.empty-card{border:1px dashed var(--line-dark);border-radius:16px;padding:56px 28px;text-align:center;display:grid;justify-items:center;gap:16px;background:var(--forest-2)}
+.empty-card svg{color:var(--gold)}
+.empty-card h3{font-size:30px}
+.empty-card p{color:var(--on-dark-soft);max-width:52ch}
+
+/* faq */
+.faq-list{max-width:820px;border-top:1px solid var(--line-light)}
+details.faq{border-bottom:1px solid var(--line-light)}
+details.faq summary{cursor:pointer;list-style:none;padding:22px 0;font-weight:600;font-size:17px;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:48px}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary svg{flex:none;color:var(--gold-text);transition:transform .18s ease}
+details.faq[open] summary svg{transform:rotate(180deg)}
+details.faq p{padding:0 0 24px;color:var(--ink-soft);font-size:15.5px;max-width:64ch}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-areas:"head form" "info form";column-gap:64px;row-gap:0;align-items:start}
+.c-head{grid-area:head}
+.c-info{grid-area:info}
+.c-form{grid-area:form}
+.contact-grid p.sub{margin-top:18px;color:var(--on-dark-soft);font-size:17px;max-width:44ch}
+.pick-note{margin-top:22px;padding:14px 16px;border:1px solid var(--line-dark);border-radius:10px;background:var(--forest-2);font-size:14.5px}
+.pick-note b{color:var(--gold)}
+.find-us{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:28px;margin-top:64px;align-items:stretch}
+.qr-card{display:flex;gap:24px;align-items:center;background:var(--ivory);color:var(--ink);border-radius:16px;padding:24px;flex-wrap:wrap}
+.qr-box{flex:none;width:150px;border-radius:10px;overflow:hidden;border:1px solid rgba(13,43,31,.15);background:#fff}
+.qr{display:block;width:100%;height:auto}
+.qr-text{flex:1 1 170px;min-width:0}
+.qr-text h3{margin:0 0 8px;font-size:24px;color:var(--ink)}
+.qr-text p{margin:0 0 16px;color:var(--ink-soft);font-size:15px;line-height:1.6}
+.map-card{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--forest-2);border:1px solid var(--line-dark);min-height:320px}
+.map-card iframe{flex:1;width:100%;min-height:280px;border:0;display:block;background:#1b3a2e}
+.map-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 18px;font-size:14px;color:var(--on-dark-soft)}
+.map-foot a{color:var(--gold);font-weight:600;padding:8px 4px}
+@media (max-width:900px){.find-us{grid-template-columns:1fr;margin-top:48px}}
+.info-list{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:0}
+.info-list li{display:flex;gap:16px;padding-block:18px;border-top:1px solid var(--line-dark)}
+.info-list li:last-child{border-bottom:1px solid var(--line-dark)}
+.info-list svg{flex:none;margin-top:3px;color:var(--gold)}
+.info-list small{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--on-dark-soft);font-weight:600}
+.info-list a.val,.info-list span.val{display:block;font-size:17px;color:var(--on-dark);margin-top:2px;padding-block:6px}
+.info-list a.val:hover{color:var(--gold)}
+.ph-text{color:var(--on-dark-soft);font-style:italic}
+form.contact-form,.thanks{background:var(--ivory);color:var(--ink);border-radius:16px;padding:36px;box-shadow:var(--shadow)}
+form.contact-form h3{font-size:30px;color:var(--ink)}
+form.contact-form > p{color:var(--ink-soft);font-size:15px;margin:8px 0 24px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:13.5px;font-weight:600;margin-bottom:7px;color:var(--ink)}
+.field input,.field select{width:100%;min-height:48px;padding:12px 14px;border-radius:6px;border:1px solid rgba(27,42,33,.28);background:#FFFDF6;color:var(--ink);font-size:16px}
+.field input:focus,.field select:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold-text)}
+.thanks{text-align:center;display:grid;justify-items:center;gap:12px}
+.thanks svg{color:var(--gold-text)}
+.thanks h3{font-size:30px;color:var(--ink)}
+.thanks p{color:var(--ink-soft)}
+@media (max-width:900px){
+  .contact-grid{grid-template-columns:1fr;grid-template-areas:"head" "form" "info";row-gap:36px}
+  form.contact-form,.thanks{padding:26px}
+}
+
+/* footer */
+footer{background:var(--forest-deep);color:var(--on-dark);padding-block:64px 120px;border-top:1px solid var(--line-dark)}
+.f-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px}
+footer p{color:var(--on-dark-soft);font-size:14.5px;margin-top:16px;max-width:38ch}
+footer h4{font-family:'Be Vietnam Pro',sans-serif;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:0;font-size:14.5px;color:var(--on-dark-soft)}
+footer ul li,footer ul a{display:flex;align-items:center;min-height:44px}
+footer ul a:hover{color:var(--gold)}
+.f-bottom{margin-top:48px;padding-top:22px;border-top:1px solid var(--line-dark);font-size:13px;color:var(--on-dark-soft)}
+@media (max-width:760px){.f-grid{grid-template-columns:1fr}}
+
+/* persistent contact */
+.call-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(9,30,21,.97);border-top:1px solid var(--line-dark);padding:10px 14px;gap:10px}
+.call-bar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:6px;font-weight:600;font-size:14.5px}
+.call-bar .call{background:var(--gold);color:var(--forest)}
+.call-bar .zalo{border:1px solid rgba(216,179,92,.6);color:var(--on-dark)}
+@media (max-width:760px){.call-bar{display:flex}}
+.zalo-float{position:fixed;right:24px;bottom:28px;z-index:50;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 20px;border-radius:999px;background:var(--gold);color:var(--forest);font-weight:600;font-size:14.5px;box-shadow:0 18px 40px -16px rgba(0,0,0,.6)}
+@media (max-width:760px){.zalo-float{display:none}}
+
+[hidden]{display:none!important}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-error{margin:12px 0 0;font-size:14px;color:#8A2B1F}
+.signup .form-error{color:#F2B3A6}
+.mobile-panel{display:none}
+</style>
+</head>
+<body>
+<div style="--gold: #D8B35C;"><header class="nav">
+  <div class="container nav-row">
+    <a class="brand" href="#trang-chu" aria-label="Anh Nông Dân - về đầu trang">
+      <img class="brand-seal" src="assets/seal.jpg" width="46" height="46" alt="">
+      <span class="brand-text"><b>ANH NÔNG DÂN</b><span>MAI VÀNG BONSAI</span></span>
+    </a>
+    <nav aria-label="Điều hướng chính">
+      <ul class="nav-links">
+        <li><a href="#trang-chu">Trang chủ</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#gioi-thieu">Giới thiệu</a></li>
+        <li><a href="#san-pham">Sản phẩm</a></li>
+    <li><a href="#dich-vu">Dịch vụ</a></li>
+        <li><a href="#phan-hoi">Phản hồi</a></li>
+        <li><a href="#lien-he">Liên hệ</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-phone" href="tel:+84339772268"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"></path></svg>0339 772 268</a>
+      <a href="#lien-he" class="btn btn-gold">Đặt mai</a>
+      <button class="burger" aria-label="Mở menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+      </button>
+    </div>
+  </div>
+  <ul class="container mobile-panel" style="display:none">
+    <li><a href="#trang-chu">Trang chủ</a></li>
+    <li><a href="#video">Video</a></li>
+    <li><a href="#gioi-thieu">Giới thiệu</a></li>
+    <li><a href="#san-pham">Sản phẩm</a></li>
+    <li><a href="#dich-vu">Dịch vụ</a></li>
+    <li><a href="#phan-hoi">Phản hồi</a></li>
+    <li><a href="#lien-he">Liên hệ</a></li>
+  </ul></header><main><section id="trang-chu" class="hero">
+  <div class="container hero-grid">
+    <div>
+      <p class="eyebrow">Mai vàng bonsai · Vĩnh Long</p>
+      <h1>Mai vàng bonsai cho người yêu <em>nghệ thuật cây cảnh</em></h1>
+      <p class="lede">Chọn một gốc mai có hồn không nên là chuyện may rủi. Ở đây bạn xem được cây thật, biết rõ dáng thế và quá trình tạo dáng, và có người hướng dẫn chăm sóc cho những mùa hoa sau.</p>
+      <div class="btn-row">
+        <a href="#san-pham" class="btn btn-gold">Xem cây hiện có</a>
+        <a href="https://zalo.me/0339772268" class="btn btn-line-dark" target="_blank" rel="noopener">Chat Zalo</a>
+      </div>
+      <ul class="trust">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"></path></svg>Xem cây thật qua video hoặc đến tận vườn trước khi quyết định</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"></path></svg>Minh bạch dáng thế và quá trình tạo dáng của từng cây</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"></path></svg>Hỗ trợ tư vấn chăm sóc trong suốt quá trình nuôi cây</li>
+      </ul>
+    </div>
+    <div class="hero-art">
+      <img src="assets/seal.jpg" width="900" height="900" alt="Logo Anh Nông Dân và gốc mai vàng bonsai đang nở hoa trong chậu men đen">
+    </div>
+  </div>
+  <div class="strip">
+    <div class="container strip-row">
+      <a href="tel:+84339772268"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"></path></svg>0339 772 268</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=%E1%BA%A4p+Thanh+Y%C3%AAn%2C+x%C3%A3+V%C4%A9nh+Th%C3%A0nh%2C+V%C4%A9nh+Long" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>Ấp Thanh Yên, xã Vĩnh Thành, Vĩnh Long</a>
+    </div>
+  </div></section><section id="video" class="band light video-band">
+  <div class="container">
+    <div class="video-head">
+      <div class="section-head" style="margin-bottom:0">
+        <p class="eyebrow">Video từ vườn</p>
+        <h2>Cây thật, vườn thật, xem trực tiếp trên TikTok</h2>
+        <p>Những video do chính vườn quay: dáng cây, khu vườn và cách chăm sóc. Xem trước khi chọn cây để yên tâm hơn.</p>
+      </div>
+      <a class="channel" href="https://www.tiktok.com/@huy.bonsai71c4" target="_blank" rel="noopener">
+        <img src="assets/seal.jpg" width="56" height="56" alt="" loading="lazy">
+        <span class="channel-text"><b>Anh Nông Dân</b><span>@huy.bonsai71c4</span><em>Kênh TikTok chính thức của vườn</em></span>
+        <span class="btn btn-gold channel-btn" style="background:var(--forest);color:var(--on-dark)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.4 1.7 3.9 4 4.1v3.1c-1.4.1-2.7-.3-4-1.1v6.1c0 3.9-3.2 6.1-6.2 5.6-2.7-.4-4.6-2.9-4.1-5.7.5-2.700 3.100-4.500 5.800-4v3.200c-1.600-.4-3 .6-3.100 2-.1 1.300 1 2.500 2.400 2.400 1.200-.1 2-1 2-2.300V3h3.200z"/></svg>Theo dõi kênh</span>
+      </a>
+    </div>
+    <div id="video-grid" class="video-grid" tabindex="0" aria-label="Danh sách video, cuộn ngang để xem thêm"></div>
+    <div class="video-nav" id="video-nav" hidden>
+      <button type="button" id="vprev" aria-label="Video trước"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" id="vnext" aria-label="Video tiếp theo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <p id="video-empty" class="video-empty" hidden>Video nổi bật đang được cập nhật. Bạn có thể xem toàn bộ video trên kênh TikTok của vườn.</p>
+  </div>
+</section><section id="gioi-thieu" class="band light-2">
+  <div class="container">
+    <img class="banner" src="assets/banner.jpg" width="1600" height="640" loading="lazy" decoding="async" alt="Gốc mai vàng bonsai nở hoa trong chậu men đen, bên cạnh logo Anh Nông Dân - Mai Vàng Bonsai">
+    <div class="about-copy">
+      <div>
+        <p class="eyebrow">Giới thiệu</p>
+        <h2 style="margin-top: 18px;">Một gốc mai bonsai cần nhiều năm để thành dáng</h2>
+        <p class="big">Mỗi gốc mai được tuyển chọn và tạo dáng trong nhiều năm, không phải cây ghép vội để kịp bán mùa vụ. Người thợ theo sát từng cây từ lúc uốn cành đến khi giao tận tay bạn.</p>
+        <div class="about-cta"><a href="#san-pham" class="btn btn-line-light">Khám phá sản phẩm</a></div>
+      </div>
+      <ul class="check-list">
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"></path></svg><span><b>Tác phẩm sống, không phải chậu cây trang trí.</b> Dáng thế được tạo công phu, có giá trị thẩm mỹ lâu dài.</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"></path></svg><span><b>Hướng dẫn chăm sóc đi kèm.</b> Tưới nước, bón phân, cắt tỉa theo từng mùa.</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"></path></svg><span><b>Đồng hành sau bán hàng.</b> Có người tư vấn khi bạn cần, không bán xong là hết trách nhiệm.</span></li>
+      </ul>
+    </div>
+  </div></section><section id="san-pham" class="band dark">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Sản phẩm</p>
+      <h2>Cây mai hiện có</h2>
+      <p>Một vài dáng mai tiêu biểu của vườn. Thông số và giá từng cây xin liên hệ để được báo chi tiết, kèm video cây thật trước khi bạn quyết định.</p>
+    </div>
+    <div class="card-grid">
+      <div class="p-card">
+        <div class="ph"><img src="assets/cay-1.jpg" alt="Mai vàng bonsai thân uốn, tán lá xanh mướt trong chậu gốm" loading="lazy" decoding="async"></div>
+        <h3>Mẫu 1</h3>
+        <p class="spec-note">Dáng thân uốn mềm, tán lá xanh. Dáng thế, tuổi cây, kích thước và giá: <b>liên hệ</b> để được báo chi tiết.</p>
+        <div class="p-actions">
+          <a href="#lien-he" class="btn btn-gold">Mua ngay</a>
+          <a href="https://zalo.me/0339772268" class="btn btn-line-dark" target="_blank" rel="noopener">Hỏi qua Zalo</a>
+        </div>
+      </div>
+      <div class="p-card">
+        <div class="ph"><img src="assets/cay-2.jpg" alt="Mai vàng bonsai tán nhiều tầng đang nở hoa vàng" loading="lazy" decoding="async"></div>
+        <h3>Mẫu 2</h3>
+        <p class="spec-note">Tán nhiều tầng, hoa vàng rực. Dáng thế, tuổi cây, kích thước và giá: <b>liên hệ</b> để được báo chi tiết.</p>
+        <div class="p-actions">
+          <a href="#lien-he" class="btn btn-gold">Mua ngay</a>
+          <a href="https://zalo.me/0339772268" class="btn btn-line-dark" target="_blank" rel="noopener">Hỏi qua Zalo</a>
+        </div>
+      </div>
+      <div class="p-card">
+        <div class="ph"><img src="assets/cay-3.jpg" alt="Mai vàng bonsai nở hoa trong chậu cổ hoa văn sơn thủy" loading="lazy" decoding="async"></div>
+        <h3>Mẫu 3</h3>
+        <p class="spec-note">Mai nở hoa trong chậu cổ. Dáng thế, tuổi cây, kích thước và giá: <b>liên hệ</b> để được báo chi tiết.</p>
+        <div class="p-actions">
+          <a href="#lien-he" class="btn btn-gold">Mua ngay</a>
+          <a href="https://zalo.me/0339772268" class="btn btn-line-dark" target="_blank" rel="noopener">Hỏi qua Zalo</a>
+        </div>
+      </div>
+    </div>
+    <p class="p-note">Còn phân vân chọn dáng? Gọi hoặc nhắn Zalo, vườn sẽ gửi video cây thực tế để bạn xem trước.</p>
+
+    <div class="signup">
+      <div>
+        <h3>Nhận thông tin cây mới</h3>
+        <p>Để lại tên và số điện thoại, vườn sẽ liên hệ khi có cây phù hợp.</p>
+      </div>
+      <div>
+        
+        <form id="signup-form" data-source="Đăng ký nhận thông tin cây mới" novalidate>
+          <div class="signup-row">
+            <input id="signup-name" type="text" name="signup-name" placeholder="Họ tên" aria-label="Họ tên" required="">
+            <input id="signup-phone" type="tel" name="signup-phone" placeholder="Số điện thoại" aria-label="Số điện thoại" required="">
+            <button type="submit" class="btn btn-gold">Đăng ký</button>
+          </div>
+        <div class="hp" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div><p class="form-error" role="alert" hidden>Chưa gửi được. Vui lòng gọi 0339 772 268 hoặc nhắn Zalo để được hỗ trợ ngay.</p></form>
+        <div class="signup-done" id="signup-done" hidden>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.2 3.2L17 9"/></svg>
+          <span>Cảm ơn bạn. Vườn sẽ liên hệ lại sớm.</span>
+        </div>
+        
+        
+      </div>
+    </div>
+  </div></section><section id="dich-vu" class="band light-2">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Dịch vụ</p>
+      <h2>Đồng hành từ lúc chọn cây đến khi hoa nở</h2>
+      <p>Những dịch vụ đi kèm để bạn yên tâm nhận cây và chăm cây lâu dài.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc">
+        <svg width="36" height="36" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h17v14H3zM20 13h5l4 4v5h-9"></path><circle cx="9" cy="24" r="2.5"></circle><circle cx="24" cy="24" r="2.5"></circle></svg>
+        <h3>Giao hàng tận nơi</h3>
+        <p>Đóng gói giữ dáng cây trong quá trình vận chuyển. Khu vực và thời gian giao theo từng nơi.</p>
+      </div>
+      <div class="svc">
+        <svg width="36" height="36" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3l11 4v8c0 7-5 11-11 14C10 26 5 22 5 15V7z"></path><path d="M11 16l4 4 7-8"></path></svg>
+        <h3>Bảo hành</h3>
+        <p>Đổi hoặc hoàn tiền nếu cây hư hỏng khi vận chuyển, theo chính sách của vườn.</p>
+      </div>
+      <div class="svc">
+        <svg width="36" height="36" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 28V6h13v22M18 12h9v16M5 28h22M9 11h5M9 16h5M9 21h5"></path></svg>
+        <h3>Đặt sỉ cho doanh nghiệp</h3>
+        <p>Số lượng lớn, có hợp đồng và xuất hóa đơn. Liên hệ để được báo giá riêng.</p>
+      </div>
+    </div>
+    <div class="btn-row svc-cta">
+      <a href="#lien-he" class="btn btn-gold" style="background: var(--forest); color: var(--on-dark);">Nhận báo giá dịch vụ</a>
+      <a href="#lien-he" class="btn btn-line-light">Liên hệ đặt sỉ</a>
+    </div>
+  </div></section><section id="phan-hoi" class="band dark">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Phản hồi khách hàng</p>
+      <h2>Lời nhận xét từ người đã chơi mai cùng vườn</h2>
+    </div>
+    <div class="empty-card">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path><path d="M8 10h8M8 13h5"></path></svg>
+      <h3>Phản hồi thật sẽ hiển thị tại đây</h3>
+      <p>Khu vực này dành cho ảnh, video và lời nhận xét của khách hàng đã mua mai. Gửi cho vườn để được đăng lên.</p>
+      <a href="#lien-he" class="btn btn-line-dark">Gửi đánh giá của bạn</a>
+    </div>
+  </div></section><section id="cau-hoi" class="band light">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Câu hỏi thường gặp</p>
+      <h2>Những điều khách hay hỏi</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq">
+        <summary>Đặt cọc giữ cây như thế nào, có hoàn lại được không?<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"></path></svg></summary>
+        <p>Đặt cọc để giữ đúng cây bạn đã chọn. Mức đặt cọc và điều kiện hoàn hoặc hủy sẽ được vườn báo rõ khi tư vấn, trước khi bạn chuyển khoản. Gửi yêu cầu ở mục Liên hệ để được tư vấn chi tiết.</p>
+      </details>
+      <details class="faq">
+        <summary>Vườn có giao hàng tận nơi không, phí ra sao?<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"></path></svg></summary>
+        <p>Vườn giao tận nơi và đóng gói giữ dáng cây khi vận chuyển. Phí và thời gian giao tùy theo địa chỉ nhận cây, liên hệ để được báo cụ thể.</p>
+      </details>
+      <details class="faq">
+        <summary>Cây hư hỏng khi vận chuyển thì sao?<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"></path></svg></summary>
+        <p>Nếu cây gặp sự cố khi vận chuyển, hãy báo ngay cho vườn kèm ảnh hoặc video. Vườn sẽ hỗ trợ xử lý theo chính sách, điều kiện cụ thể được báo rõ khi tư vấn.</p>
+      </details>
+      <details class="faq">
+        <summary>Có nhận đặt sỉ cho doanh nghiệp không?<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"></path></svg></summary>
+        <p>Có. Vườn nhận đặt số lượng lớn, có hợp đồng và xuất hóa đơn. Gửi yêu cầu ở mục Liên hệ, chọn nhu cầu “Đặt sỉ / doanh nghiệp” để được báo giá riêng.</p>
+      </details>
+    </div>
+  </div></section><section id="lien-he" class="band dark">
+  <div class="container contact-grid">
+    <div class="c-head">
+      <p class="eyebrow">Liên hệ</p>
+      <h2 style="margin-top: 18px;">Liên hệ Anh Nông Dân</h2>
+      <p class="sub">Gửi yêu cầu để được tư vấn chọn dáng mai phù hợp và giữ cây trước khi có người khác đặt.</p>
+      <p class="pick-note" id="pick-note" hidden>Bạn đang quan tâm: <b id="pick-label"></b>. Vườn sẽ ưu tiên tư vấn đúng cây này.</p>
+      
+    </div>
+    <div class="c-info">
+      <ul class="info-list">
+        <li>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"></path></svg>
+          <div><small>Hotline</small><a class="val" href="tel:+84339772268">0339 772 268</a></div>
+        </li>
+        <li>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path></svg>
+          <div><small>Zalo</small><a class="val" href="https://zalo.me/0339772268" target="_blank" rel="noopener">Nhắn Zalo 0339 772 268</a></div>
+        </li>
+        <li>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg>
+          <div><small>Facebook</small><a class="val" href="https://www.facebook.com/huy.heineken.2024" target="_blank" rel="noopener">Nhắn Facebook của vườn</a></div>
+        </li>
+        <li>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3c.3 2.4 1.7 3.9 4 4.1v3.1c-1.4.1-2.7-.3-4-1.1v6.1a6 6 0 11-6-6v3.200a2.800 2.800 0 102.800 2.800V3H16z"></path></svg>
+          <div><small>TikTok</small><a class="val" href="https://www.tiktok.com/@huy.bonsai71c4" target="_blank" rel="noopener">@huy.bonsai71c4</a></div>
+        </li>
+        <li>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
+          <div><small>Địa chỉ vườn</small><a class="val" href="https://www.google.com/maps/search/?api=1&amp;query=%E1%BA%A4p+Thanh+Y%C3%AAn%2C+x%C3%A3+V%C4%A9nh+Th%C3%A0nh%2C+V%C4%A9nh+Long" target="_blank" rel="noopener">Ấp Thanh Yên, xã Vĩnh Thành, Vĩnh Long</a></div>
+        </li>
+        <li>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.5 2"></path></svg>
+          <div><small>Giờ tham quan vườn</small><span class="val">Liên hệ để hẹn lịch tham quan</span></div>
+        </li>
+      </ul>
+    </div>
+    <div class="c-form">
+      
+      <form class="contact-form" id="contact-form" data-source="Yêu cầu tư vấn">
+        <h3>Gửi yêu cầu tư vấn</h3>
+        <p>Vườn sẽ gọi lại cho bạn sớm nhất.</p>
+        <div class="field"><label for="f-name">Họ tên</label><input id="f-name" name="name" type="text" placeholder="Nguyễn Văn A" required=""></div>
+        <div class="field"><label for="f-phone">Số điện thoại</label><input id="f-phone" name="phone" type="tel" placeholder="09xx xxx xxx" required=""></div>
+        <div class="field"><label for="f-need">Nhu cầu</label>
+          <select id="f-need" name="need">
+            <option>Mua mai</option>
+            <option>Đặt sỉ / doanh nghiệp</option>
+            <option>Tư vấn chọn dáng</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-area">Khu vực giao hàng</label><input id="f-area" name="area" type="text" placeholder="Quận/Huyện, Tỉnh/Thành"></div>
+        <button type="submit" class="btn btn-gold" style="width: 100%; background: var(--forest); color: var(--on-dark);">Gửi yêu cầu tư vấn</button>
+      <div class="hp" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div><p class="form-error" role="alert" hidden>Chưa gửi được. Vui lòng gọi 0339 772 268 hoặc nhắn Zalo để được hỗ trợ ngay.</p></form>
+      <div class="thanks" id="contact-thanks" hidden>
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.2 3.2L17 9"/></svg>
+        <h3>Cảm ơn bạn đã để lại thông tin</h3>
+        <p>Vườn sẽ liên hệ lại sớm để tư vấn dáng mai phù hợp. Cần gấp? Gọi hoặc nhắn Zalo để được hỗ trợ ngay.</p>
+        <div class="btn-row" style="justify-content:center;margin-top:8px">
+          <a class="btn btn-gold" href="tel:+84339772268" style="background:var(--forest);color:var(--on-dark)">Gọi ngay</a>
+          <a class="btn btn-line-light" href="https://zalo.me/0339772268" target="_blank" rel="noopener">Nhắn Zalo</a>
+        </div>
+      </div>
+      
+      
+    </div>
+  </div>
+  <div class="container find-us">
+    <div class="qr-card">
+      <div class="qr-box"><svg class="qr" viewBox="0 0 33 33" role="img" aria-label="Mã QR mở Zalo 0339 772 268" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="#fff"/><path d="M4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM4 5h1v1h-1zM10 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM17 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM4 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM22 7h1v1h-1zM24 7h1v1h-1zM25 7h1v1h-1zM26 7h1v1h-1zM28 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM19 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM25 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM16 9h1v1h-1zM22 9h1v1h-1zM28 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM25 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM13 11h1v1h-1zM15 11h1v1h-1zM19 11h1v1h-1zM20 11h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM24 12h1v1h-1zM25 12h1v1h-1zM26 12h1v1h-1zM28 12h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM17 13h1v1h-1zM18 13h1v1h-1zM23 13h1v1h-1zM27 13h1v1h-1zM4 14h1v1h-1zM7 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM18 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM4 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM21 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM25 15h1v1h-1zM26 15h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM7 16h1v1h-1zM8 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM12 16h1v1h-1zM13 16h1v1h-1zM15 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM19 16h1v1h-1zM21 16h1v1h-1zM22 16h1v1h-1zM23 16h1v1h-1zM24 16h1v1h-1zM26 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM11 17h1v1h-1zM14 17h1v1h-1zM15 17h1v1h-1zM19 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM23 17h1v1h-1zM24 17h1v1h-1zM28 17h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM18 18h1v1h-1zM21 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM26 18h1v1h-1zM27 18h1v1h-1zM4 19h1v1h-1zM7 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM12 19h1v1h-1zM13 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM18 19h1v1h-1zM19 19h1v1h-1zM20 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM24 19h1v1h-1zM28 19h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM7 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM14 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM28 20h1v1h-1zM12 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM26 21h1v1h-1zM28 21h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM7 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM14 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM4 23h1v1h-1zM10 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM27 23h1v1h-1zM28 23h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM7 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM13 24h1v1h-1zM16 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM28 24h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM7 25h1v1h-1zM8 25h1v1h-1zM10 25h1v1h-1zM12 25h1v1h-1zM15 25h1v1h-1zM16 25h1v1h-1zM18 25h1v1h-1zM19 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM22 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM27 25h1v1h-1zM28 25h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM7 26h1v1h-1zM8 26h1v1h-1zM10 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM14 26h1v1h-1zM15 26h1v1h-1zM17 26h1v1h-1zM18 26h1v1h-1zM19 26h1v1h-1zM20 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM27 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM17 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM26 27h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM9 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM14 28h1v1h-1zM17 28h1v1h-1zM19 28h1v1h-1zM21 28h1v1h-1zM23 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1z" fill="#0D2B1F"/></svg></div>
+      <div class="qr-text">
+        <p class="eyebrow" style="margin:0 0 10px">Quét mã Zalo</p>
+        <h3>Nhắn vườn bằng Zalo</h3>
+        <p>Mở Zalo, quét mã bên cạnh để nhắn thẳng cho vườn. Hoặc tìm theo số <b>0339 772 268</b>.</p>
+        <a class="btn btn-gold" href="https://zalo.me/0339772268" target="_blank" rel="noopener">Mở Zalo ngay</a>
+      </div>
+    </div>
+    <div class="map-card">
+      <iframe title="Bản đồ khu vực sân banh Giồng Thủ Bá" src="https://www.google.com/maps?q=S%C3%A2n%20b%C3%B3ng%20Gi%E1%BB%93ng%20Th%E1%BB%A7%20B%C3%A1%2C%20V%C4%A9nh%20Long&amp;hl=vi&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <div class="map-foot"><span>Khu vực sân banh Giồng Thủ Bá · Ấp Thanh Yên, Vĩnh Thành</span><a href="https://www.google.com/maps/search/?api=1&amp;query=S%C3%A2n%20b%C3%B3ng%20Gi%E1%BB%93ng%20Th%E1%BB%A7%20B%C3%A1%2C%20V%C4%A9nh%20Long" target="_blank" rel="noopener">Chỉ đường</a></div>
+    </div>
+  </div>
+</section></main><footer>
+  <div class="container f-grid">
+    <div>
+      <div class="brand">
+        <img class="brand-seal" src="assets/seal.jpg" width="46" height="46" alt="">
+        <span class="brand-text"><b>ANH NÔNG DÂN</b><span>MAI VÀNG BONSAI</span></span>
+      </div>
+      <p>Mai vàng bonsai cho người yêu nghệ thuật cây cảnh. Đồng hành cùng bạn từ lúc chọn cây đến khi hoa nở.</p>
+    </div>
+    <div>
+      <h4>Điều hướng</h4>
+      <ul>
+        <li><a href="#trang-chu">Trang chủ</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#gioi-thieu">Giới thiệu</a></li>
+        <li><a href="#san-pham">Sản phẩm</a></li>
+    <li><a href="#dich-vu">Dịch vụ</a></li>
+        <li><a href="#phan-hoi">Phản hồi</a></li>
+        <li><a href="#cau-hoi">Câu hỏi thường gặp</a></li>
+        <li><a href="#lien-he">Liên hệ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Liên hệ</h4>
+      <ul>
+        <li><a href="tel:+84339772268">SĐT: 0339 772 268</a></li>
+        <li><a href="https://zalo.me/0339772268" target="_blank" rel="noopener">Zalo: 0339772268</a></li>
+        <li><a href="https://www.facebook.com/huy.heineken.2024" target="_blank" rel="noopener">Facebook: huy.heineken.2024</a></li>
+        <li><a href="https://www.tiktok.com/@huy.bonsai71c4" target="_blank" rel="noopener">TikTok @huy.bonsai71c4</a></li>
+        <li>Ấp Thanh Yên, xã Vĩnh Thành, Vĩnh Long</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container"><div class="f-bottom">© Anh Nông Dân · Mai Vàng Bonsai</div></div></footer><div class="call-bar">
+  <a class="call" href="tel:+84339772268"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"></path></svg>Gọi ngay</a>
+  <a class="zalo" href="https://zalo.me/0339772268" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path></svg>Chat Zalo</a></div><a class="zalo-float" href="https://zalo.me/0339772268" target="_blank" rel="noopener">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path></svg>Chat Zalo
+</a></div>
+<script>
+(function(){
+  /* ===== CẤU HÌNH NHẬN THÔNG TIN KHÁCH (xem tài liệu hướng dẫn, Bước 2) ===== */
+  var FORM_ENDPOINT = "https://api.web3forms.com/submit"; /* Dùng Formspree thì thay bằng link dạng https://formspree.io/f/xxxxxx */
+  var ACCESS_KEY = "";   /* Web3Forms: dán Access Key nhận qua email vào giữa hai dấu ngoặc kép */
+  /* GOOGLE FORM (khuyên dùng, lưu vào Google Sheet): dán nguyên "liên kết điền sẵn" vào giữa hai dấu ngoặc kép.
+     Điền sẵn theo mẫu: Họ tên = AAA, Số điện thoại = BBB, Nhu cầu = CCC, Khu vực = DDD, Cây quan tâm = EEE */
+  var GOOGLE_FORM_LINK = "";
+  var SHOP_EMAIL = "vugtb2016@gmail.com";   /* Gmail nhận yêu cầu khi khách bấm "Gửi qua Gmail" */
+  var SHOP_ZALO = "https://zalo.me/0339772268";
+  /* VIDEO TIKTOK NỔI BẬT: mỗi dòng là một link video đầy đủ, dạng https://www.tiktok.com/@huy.bonsai71c4/video/1234567890
+     Thêm video: thêm một dòng mới. Bỏ video: xóa dòng đó. Lưu file rồi đăng lại. Nên để 3 đến 6 video. */
+  var TIKTOK_VIDEOS = [
+    "https://www.tiktok.com/@huy.bonsai71c4/video/7607041159168445717",
+    "https://www.tiktok.com/@huy.bonsai71c4/video/7707978793813544213",
+    "https://www.tiktok.com/@huy.bonsai71c4/video/7709731510198258965",
+    "https://www.tiktok.com/@huy.bonsai71c4/video/7707588471891758357",
+    "https://www.tiktok.com/@huy.bonsai71c4/video/7704993110086077717",
+    "https://www.tiktok.com/@huy.bonsai71c4/video/7705272744874642709",
+    "https://www.tiktok.com/@huy.bonsai71c4/video/7697584765897035029"
+  ];
+  /* ========================================================================== */
+
+  var pick = "";
+  var panel = document.querySelector(".mobile-panel");
+  var burger = document.querySelector(".burger");
+  function setMenu(open){ panel.style.display = open ? "flex" : "none"; burger.setAttribute("aria-expanded", open ? "true" : "false"); }
+  burger.addEventListener("click", function(){ setMenu(panel.style.display !== "flex"); });
+  panel.addEventListener("click", function(e){ if(e.target.closest("a")) setMenu(false); });
+
+  document.querySelectorAll("#san-pham .p-card").forEach(function(card, i){
+    var btn = card.querySelector(".btn-gold");
+    if(!btn) return;
+    btn.addEventListener("click", function(){
+      pick = "Mẫu " + (i + 1);
+      document.getElementById("pick-label").textContent = pick;
+      document.getElementById("pick-note").hidden = false;
+    });
+  });
+
+  /* ---- Google Form: đọc mã ô từ liên kết điền sẵn ---- */
+  var G = null;
+  (function(){
+    if(!GOOGLE_FORM_LINK) return;
+    try{
+      var u = new URL(GOOGLE_FORM_LINK.trim());
+      var m = u.pathname.match(/^(.*\/forms\/d\/e\/[^\/]+)\//);
+      if(!m) return;
+      var map = {}, roles = { AAA:"name", BBB:"phone", CCC:"need", DDD:"area", EEE:"pick" };
+      u.searchParams.forEach(function(v, k){ if(/^entry\.\d+$/.test(k) && roles[v.trim().toUpperCase()]) map[roles[v.trim().toUpperCase()]] = k; });
+      if(map.name && map.phone) G = { action: u.origin + m[1] + "/formResponse", map: map };
+    }catch(e){}
+  })();
+
+  function sendGoogle(v){
+    var b = new URLSearchParams();
+    Object.keys(G.map).forEach(function(r){ b.append(G.map[r], v[r] || ""); });
+    return fetch(G.action, { method: "POST", mode: "no-cors", body: b }).then(function(){ return true; });
+  }
+  function sendEmail(fd, form){
+    fd.append("subject", "Website Anh Nông Dân: " + form.getAttribute("data-source"));
+    fd.append("from_name", "Website Anh Nông Dân");
+    fd.append("nguon_form", form.getAttribute("data-source"));
+    if(pick) fd.append("cay_quan_tam", pick);
+    if(ACCESS_KEY) fd.append("access_key", ACCESS_KEY);
+    return fetch(FORM_ENDPOINT, { method: "POST", headers: { "Accept": "application/json" }, body: fd })
+      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return r.ok && j.success !== false; }); });
+  }
+
+  function copyText(t){
+    try{ if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).catch(function(){}); return; } }catch(e){}
+    var ta = document.createElement("textarea"); ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select(); try{ document.execCommand("copy"); }catch(e){} document.body.removeChild(ta);
+  }
+  function showMsg(form, v, src){
+    var old = form.parentNode.querySelector(".msg-panel"); if(old) old.remove();
+    var text = "Chào Anh Nông Dân, mình tên " + v.name + " (SĐT " + v.phone + ").\nMình muốn: " + v.need + "." +
+      (v.area ? "\nKhu vực: " + v.area + "." : "") + (v.pick ? "\nCây quan tâm: " + v.pick + "." : "");
+    var gmail = "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(SHOP_EMAIL) +
+      "&su=" + encodeURIComponent(src + " - " + v.name) + "&body=" + encodeURIComponent(text);
+    var box = document.createElement("div"); box.className = "msg-panel"; box.setAttribute("role", "status");
+    box.style.cssText = "background:#FFFDF6;color:#0D2B1F;border:1px solid rgba(13,43,31,.18);border-radius:10px;padding:20px;display:grid;gap:14px";
+    var h = document.createElement("strong"); h.textContent = "Bước cuối: gửi tin cho vườn"; h.style.fontSize = "17px";
+    var p = document.createElement("p"); p.style.cssText = "margin:0;font-size:14px;line-height:1.55";
+    p.textContent = "Chọn một cách bên dưới. Yêu cầu chỉ đến vườn khi bạn bấm gửi trong Zalo hoặc Gmail.";
+    var pre = document.createElement("pre"); pre.textContent = text;
+    pre.style.cssText = "margin:0;white-space:pre-wrap;font:inherit;font-size:14px;line-height:1.55;background:#F3EAD2;border-radius:8px;padding:12px";
+    var row = document.createElement("div"); row.style.cssText = "display:flex;flex-wrap:wrap;gap:10px";
+    var z = document.createElement("a"); z.className = "btn btn-gold"; z.href = SHOP_ZALO; z.target = "_blank"; z.rel = "noopener";
+    z.style.cssText = "background:#0D2B1F;color:#F6F0E0;flex:1 1 180px"; z.textContent = "Copy & Mở Zalo";
+    var g = document.createElement("a"); g.className = "btn"; g.href = gmail; g.target = "_blank"; g.rel = "noopener";
+    g.style.cssText = "border-color:#0D2B1F;color:#0D2B1F;flex:1 1 180px"; g.textContent = "Gửi qua Gmail";
+    var note = document.createElement("p"); note.style.cssText = "margin:0;font-size:13px;line-height:1.5;color:#4a5a50"; note.hidden = true;
+    note.textContent = "Đã sao chép nội dung. Mở Zalo rồi bấm Dán và Gửi nhé.";
+    z.addEventListener("click", function(){ copyText(text); note.hidden = false; });
+    var back = document.createElement("button"); back.type = "button"; back.textContent = "Sửa thông tin";
+    back.style.cssText = "background:none;border:0;padding:0;font:inherit;font-size:13px;text-decoration:underline;color:#4a5a50;cursor:pointer;justify-self:start";
+    back.addEventListener("click", function(){ box.remove(); form.hidden = false; });
+    row.appendChild(z); row.appendChild(g);
+    [h, p, pre, row, note, back].forEach(function(n){ box.appendChild(n); });
+    form.hidden = true; form.parentNode.insertBefore(box, form.nextSibling);
+  }
+
+  function wire(form, onDone){
+    var err = form.querySelector(".form-error");
+    form.addEventListener("submit", function(e){
+      e.preventDefault();
+      err.hidden = true;
+      if(!form.checkValidity()){ form.reportValidity(); return; }
+      var fd = new FormData(form);
+      if(fd.get("_gotcha") || fd.get("botcheck")){ onDone(); return; }
+      var src = form.getAttribute("data-source");
+      var v = {
+        name: fd.get("name") || fd.get("signup-name") || "",
+        phone: fd.get("phone") || fd.get("signup-phone") || "",
+        need: fd.get("need") || src || "",
+        area: fd.get("area") || "",
+        pick: pick
+      };
+      var emailOn = FORM_ENDPOINT && (ACCESS_KEY || !/web3forms/.test(FORM_ENDPOINT));
+      if(!G && !emailOn){ showMsg(form, v, src); return; }
+      var btn = form.querySelector("button[type=submit]"); var label = btn.textContent;
+      btn.disabled = true; btn.textContent = "Đang gửi...";
+      var jobs = [];
+      if(G) jobs.push(sendGoogle(v).catch(function(){ return false; }));
+      if(emailOn) jobs.push(sendEmail(fd, form).catch(function(){ return false; }));
+      Promise.all(jobs).then(function(res){
+        if(res.some(function(x){ return x; })){ onDone(); } else { err.hidden = false; }
+      }).then(function(){ btn.disabled = false; btn.textContent = label; });
+    });
+  }
+  (function(){
+    var grid = document.getElementById("video-grid"), empty = document.getElementById("video-empty"), n = 0;
+    TIKTOK_VIDEOS.forEach(function(url){
+      var m = /^https:\/\/www\.tiktok\.com\/@[\w.]+\/video\/(\d+)/.exec((url || "").trim());
+      if(!m) return;
+      var item = document.createElement("figure"); item.className = "video-item";
+      var frame = document.createElement("div"); frame.className = "video-frame";
+      var f = document.createElement("iframe"); f.src = "https://www.tiktok.com/embed/v2/" + m[1]; f.loading = "lazy";
+      f.title = "Video TikTok của vườn mai Anh Nông Dân"; f.allowFullscreen = true; f.setAttribute("allow", "encrypted-media; fullscreen");
+      f.setAttribute("referrerpolicy", "strict-origin-when-cross-origin"); frame.appendChild(f);
+      var cap = document.createElement("figcaption"), a = document.createElement("a");
+      a.href = m[0]; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Xem trên TikTok"; cap.appendChild(a);
+      item.appendChild(frame); item.appendChild(cap); grid.appendChild(item); n++;
+    });
+    if(!n){ empty.hidden = false; }
+    else{
+      var nav = document.getElementById("video-nav"); nav.hidden = false;
+      function step(d){ var it = grid.querySelector(".video-item"); grid.scrollBy({ left: d * (it.offsetWidth + 24), behavior: "smooth" }); }
+      document.getElementById("vprev").addEventListener("click", function(){ step(-1); });
+      document.getElementById("vnext").addEventListener("click", function(){ step(1); });
+    }
+  })();
+  var cf = document.getElementById("contact-form");
+  wire(cf, function(){ cf.hidden = true; document.getElementById("contact-thanks").hidden = false; });
+  var sf = document.getElementById("signup-form");
+  wire(sf, function(){ sf.hidden = true; document.getElementById("signup-done").hidden = false; });
+})();
+</script>
+</body>
+</html>
